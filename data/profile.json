@@ -158,7 +158,8 @@
         "Weiming Zhang",
         "Nenghai Yu"
       ],
-      "status": "major_revision",
+      "status": "published",
+      "venue_note": "Accepted",
       "paper": "https://arxiv.org/pdf/2410.18561",
       "code": ""
     },
@@ -316,5 +317,5 @@
       "year": "2024"
     }
   ],
-  "updated": "November 2026"
+  "updated": "December 2026"
 }
